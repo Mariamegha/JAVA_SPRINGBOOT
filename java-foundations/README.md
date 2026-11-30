@@ -13,3 +13,4 @@ focus on understanding language behavior rather than on framework abstractions.
 - [03 - Encapsulation and access modifiers](03-encapsulation-access-modifiers/README.md)
 - [04 - Static in Java](04-static/README.md)
 - [06 - Exception handling](06-exception-handling/README.md)
+- [07 - Java generics](07-generics/README.md)
