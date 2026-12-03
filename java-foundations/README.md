@@ -14,3 +14,4 @@ focus on understanding language behavior rather than on framework abstractions.
 - [04 - Static in Java](04-static/README.md)
 - [06 - Exception handling](06-exception-handling/README.md)
 - [07 - Java generics](07-generics/README.md)
+- [10 - Functional interfaces and lambda expressions](10-functional-interfaces-lambdas/README.md)
